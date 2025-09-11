@@ -1,0 +1,168 @@
+/* Importing a clean Google font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+  color: #333;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease-in-out;
+}
+
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.mood-selector {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.mood-selector p {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.mood-options button {
+  font-size: 26px;
+  margin: 5px;
+  padding: 8px 12px;
+  border: 2px solid transparent;
+  background: #f3f4f6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.mood-options button:hover {
+  transform: scale(1.1);
+  background-color: #e0e7ff;
+}
+
+.mood-options .selected {
+  border-color: #6366f1;
+  background-color: #e0e7ff;
+}
+
+.journal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.journal-form textarea {
+  resize: none;
+  padding: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 16px;
+  background: #f9fafb;
+  transition: border-color 0.2s;
+}
+
+.journal-form textarea:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+.journal-form button {
+  background-color: #6366f1;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.journal-form button:hover {
+  background-color: #4f46e5;
+}
+
+.entry-list {
+  margin-top: 20px;
+}
+
+.journal-entry {
+  background-color: #f3f4f6;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  margin-bottom: 15px;
+  transition: box-shadow 0.2s;
+}
+
+.journal-entry:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.mood {
+  font-size: 22px;
+}
+
+.date {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.journal-entry p {
+  font-size: 16px;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .app {
+    padding: 20px;
+  }
+
+  .journal-form textarea {
+    font-size: 14px;
+  }
+
+  .journal-form button {
+    font-size: 14px;
+  }
+
+  .journal-entry {
+    padding: 15px;
+  }
+}
