@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/emontiontracker/static/css/main.90a2a62b.css",
+    "main.js": "/emontiontracker/static/js/main.ccf19efc.js",
+    "static/js/453.ed229070.chunk.js": "/emontiontracker/static/js/453.ed229070.chunk.js",
+    "index.html": "/emontiontracker/index.html",
+    "main.90a2a62b.css.map": "/emontiontracker/static/css/main.90a2a62b.css.map",
+    "main.ccf19efc.js.map": "/emontiontracker/static/js/main.ccf19efc.js.map",
+    "453.ed229070.chunk.js.map": "/emontiontracker/static/js/453.ed229070.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.90a2a62b.css",
+    "static/js/main.ccf19efc.js"
+  ]
+}
